@@ -2,7 +2,9 @@
 
 MealMate helps students and young professionals turn a meal idea into a grocery cart. A grocery retailer could use it to reduce item-by-item search and make carts easier to complete.
 
-This repo is a local prototype: **Node.js 24 + Express + plain HTML/CSS/JS + OpenAI Node SDK**, with session-scoped state (no database) and a read-only simulated grocery catalog.
+This repo is a local prototype: **Node.js 24 + Express + plain HTML/CSS/JS + OpenAI Node SDK**, with session-scoped state and a read-only simulated grocery catalog.
+
+This prototype is hosted online at https://mealmate-86ze.onrender.com/
 
 ## Features
 
@@ -11,9 +13,11 @@ This repo is a local prototype: **Node.js 24 + Express + plain HTML/CSS/JS + Ope
 3. **Recipe Book** — approved carts saved in the browser (`localStorage`) for reorder between sessions
 4. **Review / match / price** — catalog matching, package math, pantry / skip / swap / quantity controls
 5. **Budget** — remaining/overage shown as informational, linked cheaper substitutes; over-budget does not block approval
-6. **View recipe** — step-by-step cook instructions next to Approve (Saved Example / offline cache for known meals; Live AI when configured). Failures show retry and never block approval.
+6. **View recipe** — step-by-step cook instructions next to Approve (Offline cache fallback for known meals; Live AI when configured). Failures show retry and never block approval.
 7. **Approve** — server-side revalidation; simulated snapshot (no payment, stock not decremented). Unmatched / unpriceable ingredients stay visible, are left out of the estimated total and budget, and do not block approval (disclosed on the snapshot).
 8. **Instacart link** — after approve, optional deep-link search on Instacart (no partner API)
+
+## Online Onrender Link : https://mealmate-86ze.onrender.com/
 
 ## Local setup
 
